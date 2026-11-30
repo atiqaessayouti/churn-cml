@@ -74,7 +74,7 @@ def train_model(X_tr, y_tr, plot_name, class_weight=None):
 
     clf = RandomForestClassifier(
         n_estimators=300,
-        max_depth=10,
+        max_depth=6,
         random_state=SEED,
         class_weight=class_weight
     )
